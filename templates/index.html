@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Spirit Animal Quiz</title>
+    <style>
+        .button {
+            display: inline-block;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            text-decoration: none;
+            color: #000000;
+            background-color: #a9ddf6;
+            border: none;
+            border-radius: 5px;
+            margin-top: 20px; /* Add some space above the button */
+            box-shadow: 2px 2px 5px rgba(0,0,0,0.3); /* Adds the shadow */
+        }
+    </style>
+</head>
+<body style="text-align: center; background-color: #e9faff;">
+    <h1>What is your <br> Spirit Animal?</h1>
+    <p>Take this personality test to find out!</p>
+    <video style="border: 10px solid #a9ddf6; margin-top: 10px; box-sizing: border-box;box-shadow: 5px 5px 15px rgba(0,0,0,0.5);" width="775" height="445" autoplay muted loop>
+        <source src="{{ url_for('static', filename='wolfVid.mp4') }}" type="video/mp4">
+    Your browser does not support the video tag.
+    </video>
+    <br>
+    <a href="{{ url_for('quiz') }}" class="button">Start</a>
+</body>
+</html>
